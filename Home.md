@@ -1,0 +1,3 @@
+Welcome to the Calculating-Area-of-a-map wiki!
+
+Calculating the area of a map using computational methods may have many ways and means. Here I attempt to solve a polynomial equation of a line covering a specific area and integrate the polynomial function of the lines to calculate the area. For the computational calculations, the Lagrangian interpolation and Newton-Raphson method were used. The results were tested using the Monte-Carlo method.
